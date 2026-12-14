@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.20
+
+- Updated for ICARUS Week 262.
+- Wards now cover the new placed decorations.
+
 ## 1.19
 
 - Updated for ICARUS Week 261.
