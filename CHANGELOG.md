@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.21
+
+- Updated for ICARUS Week 263.
+- Set individual doors to close after 5, 15 or 30 seconds, follow the base setting or stay open until you close them.
+- Reserve a shared chest so benches skip its supplies without changing who can open it.
+- Give a friend access for 30 minutes, 1 hour or 24 hours.
+- Find gaps in Ward coverage and review shared doors, chests and benches across joined Wards.
+- Refresh your access from the lock menu. Server admins can check a player's permissions, search loaded Wards and filter recent activity.
+
 ## 1.20
 
 - Updated for ICARUS Week 262.

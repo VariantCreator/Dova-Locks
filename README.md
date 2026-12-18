@@ -2,26 +2,25 @@
 
 Your base. Your PIN. Your questionable choice of roommates.
 
-**Version 1.20 is ready for ICARUS Week 262.** Wards now cover the new placed decorations, including ponds, waterfalls, terrariums and trophies.
+**Dova Locks 1.21 for ICARUS Week 263** lets you lock a single door, protect a whole base with a Ward, or give a friend access without handing over your PIN.
 
-- **Auto-close doors** shuts open doors in your base after five seconds.
-- **Craft from shared storage** lets benches pull ingredients from your base’s shared chests. The recipe shows how much you have and how much you need for the whole batch. Private chests stay private.
+- **This Object** lets you set a door to close after 5, 15 or 30 seconds, or leave it manual. You can also reserve a shared chest so the crafting bench leaves your supplies alone.
+- **Players** lets you grant access for 30 minutes, 1 hour, 24 hours or until you remove it.
+- **Show Gaps Only** highlights unprotected pieces. Open **Shared Objects** at your Ward to see which doors, chests and benches you've shared.
 
 [Download](https://github.com/VariantCreator/Dova-Locks/releases/latest) | [Nexus](https://www.nexusmods.com/icarus/mods/325)
 
 ## Install
 
-Close ICARUS and stop the server. Extract the ZIP and replace `Dova-Locks_P.pak` in `Icarus/Content/Paks/mods`.
+Close ICARUS. If you host the server, stop it and back up your prospect and both A/B lock saves. Put `Dova-Locks_P.pak` in `Icarus/Content/Paks/mods`. If you downloaded the ZIP, extract it first.
 
-Install **1.20 on the server and every player's PC**. Back up your prospect and A/B lock saves, keep one active Dova copy, and rebuild any merge containing it. For Jimk72's IMM, replace the old imported Dova entry, extract the new PAK as a mod, and rebuild your list.
+Use **the same Week 263 file on the server and every player's PC**. Keep one active copy. If you use a merged pack, replace the old Dova Locks entry and rebuild it.
 
 ## Use it
 
-Hold **Shift + Interact** on a supported object for lock controls. Learn **Dova's Ward** beside Flow Meter in Tier 4. Craft it at a Fabricator or Manufacturer, then tap **Interact** on the placed Ward.
+Look at a door, window, chest or bench. Hold **Shift**, then hold **Interact** to set a four-digit PIN. For a larger area, learn **Dova's Ward** beside Flow Meter in Tier 4. Craft it at a Fabricator or Manufacturer, place it and tap **Interact**.
 
-Choose a known player or enter their Steam ID without sharing the PIN. Share a single door, chest, or bench through the **Object** tab. A shared door grants open and close access. Shared chests and benches also allow taking items. Pickup and lock controls still need permission.
-
-Link your base, choose your boundary color, and join up to three Wards. Server admins can set the connected Ward limit from one to three. Anyone can repair. Renovations need permission.
+Door won't open? Try **Refresh Access** in the **Lock** tab. Server admins can check a player's access, search loaded Wards and filter recent activity in **Server Admin**.
 
 [Full guide](https://github.com/VariantCreator/Dova-Locks/blob/main/GUIDE.md) | [Report a problem](https://github.com/VariantCreator/Dova-Locks/issues)
 
