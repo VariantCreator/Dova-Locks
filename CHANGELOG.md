@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.22
+
+- Updated Dova Locks for ICARUS Week 264, including the latest item and recipe changes.
+
 ## 1.21
 
 - Updated for ICARUS Week 263.

@@ -1,10 +1,10 @@
-# Dova Locks 1.21 guide
+# Dova Locks 1.22 guide
 
 [Quick start](https://github.com/VariantCreator/Dova-Locks/blob/main/README.md)
 
 ## Get started
 
-Close ICARUS. If you host the server, stop it and back up your prospect and both A/B lock saves. Put `Dova-Locks_P.pak` in `Icarus/Content/Paks/mods`, creating the mods folder if needed. Replace the old PAK and keep one active copy. **The server and every player need the same Week 263 build of Dova Locks 1.21 and a compatible mod list.**
+Close ICARUS. If you host the server, stop it and back up your prospect and both A/B lock saves. Put `Dova-Locks_P.pak` in `Icarus/Content/Paks/mods`, creating the mods folder if needed. Replace the old PAK and keep one active copy. **The server and every player need the same Week 264 build of Dova Locks 1.22 and a compatible mod list.**
 
 For a regular lock, look at a supported door, window, container or bench. Hold **Shift**, then hold your **Interact key**. That's F by default, or your custom key. Set four digits and use **Link connected base** to protect the connected structure.
 
@@ -95,7 +95,7 @@ Stop the server before editing. For a remote server, download both saves, edit t
 
 ## Mod managers and Pickup and Move
 
-Extract the standalone 1.21 PAK as a mod in Jimk72's IMM. The Variant Mod Organizer can merge PAKs too. Replace the old imported Dova entry, refresh game data after an ICARUS update, and rebuild your list. Keep one active copy of each mod.
+Extract the standalone 1.22 PAK as a mod in Jimk72's IMM. The Variant Mod Organizer can merge PAKs too. Replace the old imported Dova entry, refresh game data after an ICARUS update, and rebuild your list. Keep one active copy of each mod.
 
 With [Pickup and Move 1.0 by BuggyGames](https://www.nexusmods.com/icarus/mods/338), put Pickup and Move **before Dova Locks** in the merge order. This keeps the permission checks. Its T move follows normal pickup rights, and its storage-opening actions follow normal access rights. Private storage keeps its own access list.
 
