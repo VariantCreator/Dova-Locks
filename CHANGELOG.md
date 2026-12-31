@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.24
+
+- Updated Dova Locks for ICARUS Week 265.
+- Players now have up to two minutes to answer the server's version check.
+- When the server's message gets through, the title screen explains whether your version differs from the server's (DL001) or the check timed out (DL002).
+
 ## 1.22
 
 - Updated Dova Locks for ICARUS Week 264, including the latest item and recipe changes.
@@ -97,10 +103,10 @@
 
 - Pickup and Move now follows Dova's pickup permissions, including private storage.
 - Its storage-opening actions also respect access. T is not a spare key.
-- Added a compatibility download for separate PAK installs. For merges, put Dova after Pickup and Move.
+- Added a compatibility download for separate PAK installs.
 
 ## 1.1.5
-- Added IMM compatibility
+- Added support for Icarus Mod Manager.
 *Note*
 - Mods altering splines, or deployable placement may not be compatible
 

@@ -2,13 +2,13 @@
 
 Your base. Your PIN. Your questionable choice of roommates.
 
-**Dova Locks 1.22 for ICARUS Week 264**
+**Dova Locks 1.24 for ICARUS Week 265**
 
 Lock a single door, protect your whole base with a Ward, or let a friend in without giving them your PIN.
 
-- **This Object** lets you set a door to close after 5, 15 or 30 seconds, or leave it manual. You can also reserve a shared chest so the crafting bench leaves your supplies alone.
-- **Players** lets you grant access for 30 minutes, 1 hour, 24 hours or until you remove it.
-- **Show Gaps Only** highlights unprotected pieces. Open **Shared Objects** at your Ward to see which doors, chests and benches you've shared.
+## New in 1.24
+
+Slow load? Your game now has up to two minutes to answer the server's version check. If the check fails and the server's message gets through, you'll see why and what to try next.
 
 [Download](https://github.com/VariantCreator/Dova-Locks/releases/latest) | [Nexus](https://www.nexusmods.com/icarus/mods/325)
 
@@ -16,7 +16,7 @@ Lock a single door, protect your whole base with a Ward, or let a friend in with
 
 Close ICARUS. If you host the server, stop it and back up your prospect and both A/B lock saves. Put `Dova-Locks_P.pak` in `Icarus/Content/Paks/mods`. If you downloaded the ZIP, extract it first.
 
-Use **the same Week 264 file on the server and every player's PC**. Keep one active copy. If you use a merged pack, replace the old Dova Locks entry and rebuild it.
+Use **the same Week 265 file on the server and every player's PC**. Keep one active copy.
 
 ## Use it
 

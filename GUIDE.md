@@ -1,12 +1,21 @@
-# Dova Locks 1.22 guide
+# Dova Locks 1.24 guide
 
 [Quick start](https://github.com/VariantCreator/Dova-Locks/blob/main/README.md)
 
 ## Get started
 
-Close ICARUS. If you host the server, stop it and back up your prospect and both A/B lock saves. Put `Dova-Locks_P.pak` in `Icarus/Content/Paks/mods`, creating the mods folder if needed. Replace the old PAK and keep one active copy. **The server and every player need the same Week 264 build of Dova Locks 1.22 and a compatible mod list.**
+Close ICARUS. If you host the server, stop it and back up your prospect and both A/B lock saves. Put `Dova-Locks_P.pak` in `Icarus/Content/Paks/mods`, creating the mods folder if needed. Replace the old PAK and keep one active copy. **The server and every player need the same Week 265 build of Dova Locks 1.24 and a compatible mod list.**
 
 For a regular lock, look at a supported door, window, container or bench. Hold **Shift**, then hold your **Interact key**. That's F by default, or your custom key. Set four digits and use **Link connected base** to protect the connected structure.
+
+## Joining a server
+
+Dova Locks gives your game up to two minutes to reply. The check finishes as soon as your game responds. If the server's message reaches your game, look for **Base Locking System** on the title screen.
+
+- **DL001** means your version doesn't match. Close ICARUS, replace your PAK with the host's version and restart the game.
+- **DL002** means the server didn't receive your reply in time. Try reconnecting. If it happens again, check with the host that you're both using the same file.
+
+If your game doesn't receive a reason, you'll see the usual ICARUS message. Other connection timeouts still apply.
 
 ## Base settings
 
@@ -92,18 +101,13 @@ The host holds the world's lock saves, usually under `%LOCALAPPDATA%/Icarus/Save
 
 Stop the server before editing. For a remote server, download both saves, edit them with the Organizer, then upload both replacements. Editing a client's local files does not edit a remote server.
 
+## Other mods
 
-## Mod managers and Pickup and Move
+Dova Locks works on its own. If you also use [Pickup and Move 1.0 by BuggyGames](https://www.nexusmods.com/icarus/mods/338), keep both original mods and add `Dova-Locks-PickupMove_1_P.pak` from the [1.1.6 compatibility ZIP](https://github.com/VariantCreator/Dova-Locks/releases/tag/v1.1.6). Keep its filename and remove it if you uninstall Pickup and Move.
 
-Extract the standalone 1.22 PAK as a mod in Jimk72's IMM. The Variant Mod Organizer can merge PAKs too. Replace the old imported Dova entry, refresh game data after an ICARUS update, and rebuild your list. Keep one active copy of each mod.
+Moving an object requires pickup permission. Opening storage still uses the normal access rules, including private chest access lists.
 
-With [Pickup and Move 1.0 by BuggyGames](https://www.nexusmods.com/icarus/mods/338), put Pickup and Move **before Dova Locks** in the merge order. This keeps the permission checks. Its T move follows normal pickup rights, and its storage-opening actions follow normal access rights. Private storage keeps its own access list.
-
-For separate PAK installs, keep both original mods and add `Dova-Locks-PickupMove_1_P.pak` from the [1.1.6 compatibility ZIP](https://github.com/VariantCreator/Dova-Locks/releases/tag/v1.1.6). That compatibility PAK is unchanged. Keep that filename unchanged. Remove it if you uninstall Pickup and Move. Do not add this separate compatibility PAK over an IMM or Organizer merge.
-
-Dova Locks works on its own. Install Pickup and Move separately if you want its features. Use the same setup on the server and clients.
-
-Other mods can conflict if they replace the same game assets. Merging data does not combine conflicting Blueprint behavior. Game updates may need a mod update.
+Other mods can conflict if they replace the same game assets. Game updates may require a mod update.
 
 [Report a problem](https://github.com/VariantCreator/Dova-Locks/issues) with your version, what happened and any other mods involved. Logs and screenshots help. A screenshot of your PIN helps the wrong people, so leave that out.
 
