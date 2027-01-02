@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.25
+
+- Fixed a bug that could let anyone open or claim a linked door while the base was loading.
+- New doors now save their link as soon as the base picks them up.
+- Removing a base lock and immediately setting a new PIN on one door now keeps that PIN after a restart.
+
 ## 1.24
 
 - Updated Dova Locks for ICARUS Week 265.

@@ -1,12 +1,16 @@
-# Dova Locks 1.24 guide
+# Dova Locks 1.25 guide
 
 [Quick start](https://github.com/VariantCreator/Dova-Locks/blob/main/README.md)
 
 ## Get started
 
-Close ICARUS. If you host the server, stop it and back up your prospect and both A/B lock saves. Put `Dova-Locks_P.pak` in `Icarus/Content/Paks/mods`, creating the mods folder if needed. Replace the old PAK and keep one active copy. **The server and every player need the same Week 265 build of Dova Locks 1.24 and a compatible mod list.**
+Close ICARUS. If you host the server, stop it and back up your prospect and both A/B lock saves. Put `Dova-Locks_P.pak` in `Icarus/Content/Paks/mods`, creating the mods folder if needed. Replace the old PAK and keep one active copy. **The server and every player need the same Week 265 build of Dova Locks 1.25 and a compatible mod list.**
 
 For a regular lock, look at a supported door, window, container or bench. Hold **Shift**, then hold your **Interact key**. That's F by default, or your custom key. Set four digits and use **Link connected base** to protect the connected structure.
+
+Doors added to a linked base save their link as soon as the base picks them up. To switch to just one locked door, remove the base lock and set a PIN on that door. You can do this right away.
+
+If a lock was already lost, check who owns the door before setting a new PIN. This update can't recover an erased PIN.
 
 ## Joining a server
 
